@@ -8,7 +8,7 @@
 5. What is a pull request
 6. What is an Issue
 
-1. [Git is a version control system, which allows a team to work together on creating projects.]
+[1. Git is a version control system, which allows a team to work together on creating projects.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
