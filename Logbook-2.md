@@ -78,7 +78,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+[The Entity Framework approach reduces the amount of maintenance needed for data-oriented applications, as it allows developers to program in an application model instead of directly into a relational storage framework.]
 
 ## Question 6 (6 marks)
 
