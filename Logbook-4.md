@@ -8,7 +8,12 @@
 5. What is a pull request
 6. What is an Issue
 
-[1. Git is a version control system, which allows a team to work together on creating projects.]
+[1. Git is a version control system, which allows a team to work together on creating projects.
+ 2. Commit, Push, and Pull are commands in Git. Commit allows a user to capture the changes made to their progress at a certain point in time. Push is an uploading of the changes made while committing, to a user's set repo. Pull is used to download changes made by other users to a joint repo (remote repository) and immediately update one's local repository to match that content.
+ 3. The clone command is used to copy an existing repo into a new local repository, with the intent of passing the content on without rewriting all of it.
+ 4. Branching allows developers to split from the original code and isolate their work from others', without affecting their work.
+ 5. Pull request represents a command where a repo contributor asks the maintainer of a repo to review changes to the code that they would like to submit, without affecting the code itself if anything is wrong with it.
+ 6. Issues are a section in Git that allows users to raise ideas, point out bugs, and follow the changes that have been made to the repo, all while not leaving GitHub.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
