@@ -26,7 +26,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+[Client-side (or front-end) code is the coding that runs on a user's web browswer, the displayed portion of web development. Server-side (or back-end) code is the systems that run on the web servers.]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
