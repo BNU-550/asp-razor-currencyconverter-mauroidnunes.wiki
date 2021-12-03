@@ -36,14 +36,23 @@ ASP.NET Core 5.0 MVC Movies Tutorial
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
-2. Added and model
+2. Added a model
 3. Scaffolded a model
 4. Added your three favourite movies
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+https://github.com/BNU-550/asp-mvc-movies-mauroidnunes
+
+[Images]
+
+https://github.com/BNU-550/asp-mvc-movies-mauroidnunes/blob/main/webapp.png
+
+https://github.com/BNU-550/asp-mvc-movies-mauroidnunes/blob/main/model.png
+
+https://github.com/BNU-550/asp-mvc-movies-mauroidnunes/blob/main/scaffold.png
+
+https://github.com/BNU-550/asp-mvc-movies-mauroidnunes/blob/main/movies.png
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
