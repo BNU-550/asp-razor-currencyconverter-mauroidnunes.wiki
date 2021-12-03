@@ -11,8 +11,11 @@ is entered.
 
 *https://github.com/BNU-550/asp-razor-currencyconverter-mauroidnunes*     
 
+[Images]
 https://github.com/BNU-550/asp-razor-currencyconverter-mauroidnunes/blob/main/emailmissing.png
-
+https://github.com/BNU-550/asp-razor-currencyconverter-mauroidnunes/blob/main/entering.png
+https://github.com/BNU-550/asp-razor-currencyconverter-mauroidnunes/blob/main/namemissing.png
+https://github.com/BNU-550/asp-razor-currencyconverter-mauroidnunes/blob/main/success.png
 
 ## Task 2 (4 marks)
 
