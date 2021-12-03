@@ -114,4 +114,4 @@ Research the following concepts and explain in your own words what they are and 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+[In reality, we are using both approaches, as ASP.NET is about building web applications (client-side) while inserting data to backup said application (server-side). In the case of this module, both HTML and C# are used.]
