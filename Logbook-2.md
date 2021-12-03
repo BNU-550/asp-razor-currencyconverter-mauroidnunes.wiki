@@ -17,7 +17,15 @@ Screenshot your code and working UI where appropriate
 
 https://github.com/BNU-550/asp-razor-movies-mauroidnunes
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Images]
+
+https://github.com/BNU-550/asp-razor-movies-mauroidnunes/blob/main/razorpagesapp.png
+
+https://github.com/BNU-550/asp-razor-movies-mauroidnunes/blob/main/model.png
+
+https://github.com/BNU-550/asp-razor-movies-mauroidnunes/blob/main/scaffolded.png
+
+https://github.com/BNU-550/asp-razor-movies-mauroidnunes/blob/main/favoritemovies.png
 
  
 ## Task 2 MVC Movies (8 Marks)
