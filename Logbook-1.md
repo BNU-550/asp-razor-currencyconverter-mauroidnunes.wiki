@@ -11,7 +11,7 @@ is entered.
 
 *https://github.com/BNU-550/asp-razor-currencyconverter-mauroidnunes*     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+*asp-razor-currencyconverter-mauroidnunes/emailmissing.png*
 
 
 ## Task 2 (4 marks)
