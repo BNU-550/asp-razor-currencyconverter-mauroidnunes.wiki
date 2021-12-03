@@ -102,12 +102,13 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
 - Database First
+[It is an approach which allows the Entity Framework that is built into Visual Studio toto automatically generate a data model consisting of properties and classes that correspond to usual database items such as columns and tables. This only happens if a database is already available. Furthermore, EF provides a display that is used to edit where the XML is saved.]
 - Model First
+[If no database is found, a model can be created by using the embedded EF. Once said model is completed, new data defition language statements can be created in order to generate a database, with its models and mapping being stored in the same way that Database First is stored.]
 - Code First
+[If there is an existing database, Entity Framework tools can will create classes and attributes that correspond to the tables and columns that already exist. If there is no database, classes and attributes that act like tables and columns may be created. Furthermore, if this approach is used, Code First Migrations can be used to automate the process of transfering the database schema to the production side.]
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
-
-[INSERT ANSWER HERE]
 
 ## Question 7 (2 mark): 
 
